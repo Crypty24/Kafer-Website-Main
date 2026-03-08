@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Services - KAFER Consulting</title>
+  <meta name="description" content="Nos domaines d’intervention - KAFER Consulting" />
+  <link rel="icon" href="assets/kafer_logo.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a href="index.html" class="brand">
+      <img src="assets/kafer_logo.png" alt="KAFER Consulting logo" />
+      <div>
+        <div class="name">KAFER Consulting</div>
+        <div class="tag" id="brandTag">Paris, France • contact@kaferconsulting.com</div>
+      </div>
+    </a>
+    <nav class="menu" id="navMenu">
+      <a href="index.html" data-i18n="nav_home">Accueil</a>
+      <a href="about.html" data-i18n="nav_about">À propos</a>
+      <a href="services.html" data-i18n="nav_services">Services</a>
+      <a href="resources.html" data-i18n="nav_resources">Ressources</a>
+      <a href="contact.html" data-i18n="nav_contact">Contact</a>
+      <button class="lang-switch fr" id="langSwitch" aria-label="Switch language">
+        <div class="slider"></div>
+        <span class="fr">FR</span>
+        <span class="en">EN</span>
+      </button>
+    </nav>
+    <button class="hamburger" id="hamburgerBtn" aria-label="Menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <section id="services" class="section">
+    <div class="container">
+      <h2 data-i18n="sec_domains">Nos domaines d’intervention</h2>
+      <div class="kicker"></div>
+      <div class="accordion-container">
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <h3 data-i18n="service1_t"></h3>
+            <span class="accordion-icon">+</span>
+          </div>
+          <div class="accordion-content">
+            <p data-i18n="service1_p"></p>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <h3 data-i18n="service2_t"></h3>
+            <span class="accordion-icon">+</span>
+          </div>
+          <div class="accordion-content">
+            <p data-i18n="service2_p"></p>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <h3 data-i18n="service3_t"></h3>
+            <span class="accordion-icon">+</span>
+          </div>
+          <div class="accordion-content">
+            <p data-i18n="service3_p"></p>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <h3 data-i18n="service4_t"></h3>
+            <span class="accordion-icon">+</span>
+          </div>
+          <div class="accordion-content">
+            <p data-i18n="service4_p"></p>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <h3 data-i18n="service5_t"></h3>
+            <span class="accordion-icon">+</span>
+          </div>
+          <div class="accordion-content">
+            <p data-i18n="service5_p"></p>
+          </div>
+        </div>
+        <div class="accordion-item">
+          <div class="accordion-header">
+            <h3 data-i18n="service6_t"></h3>
+            <span class="accordion-icon">+</span>
+          </div>
+          <div class="accordion-content">
+            <p data-i18n="service6_p"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="card" style="min-height: auto; border-left: 4px solid var(--gold);">
+        <h2 data-i18n="actors_title">Acteurs que nous accompagnons</h2>
+        <div class="kicker"></div>
+        <ul data-i18n="actors_list" style="color: var(--text); line-height: 1.8; list-style-type: none; padding-left: 0;">
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container cols">
+    <div>
+      <div data-i18n="foot_left">KAFER Consulting — Paris, France</div>
+      <div class="small">Email : <a href="mailto:contact@kaferconsulting.com">contact@kaferconsulting.com</a></div>
+    </div>
+    <div class="small" style="text-align:right" data-i18n="foot_right">© KAFER Consulting. Tous droits réservés.</div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

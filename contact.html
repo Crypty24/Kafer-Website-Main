@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact - KAFER Consulting</title>
+  <meta name="description" content="Contactez KAFER Consulting pour vos projets de qualité et gestion des risques." />
+  <link rel="icon" href="assets/kafer_logo.png" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a href="index.html" class="brand">
+      <img src="assets/kafer_logo.png" alt="KAFER Consulting logo" />
+      <div>
+        <div class="name">KAFER Consulting</div>
+        <div class="tag" id="brandTag">Paris, France • contact@kaferconsulting.com</div>
+      </div>
+    </a>
+    <nav class="menu" id="navMenu">
+      <a href="index.html" data-i18n="nav_home">Accueil</a>
+      <a href="about.html" data-i18n="nav_about">À propos</a>
+      <a href="services.html" data-i18n="nav_services">Services</a>
+      <a href="resources.html" data-i18n="nav_resources">Ressources</a>
+      <a href="contact.html" data-i18n="nav_contact">Contact</a>
+      <button class="lang-switch fr" id="langSwitch" aria-label="Switch language">
+        <div class="slider"></div>
+        <span class="fr">FR</span>
+        <span class="en">EN</span>
+      </button>
+    </nav>
+    <button class="hamburger" id="hamburgerBtn" aria-label="Menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <section id="contact" class="section">
+    <div class="container">
+      <div class="card">
+        <h2 data-i18n="cta_title">Un projet ? Écrivez-nous.</h2>
+        <div class="kicker"></div>
+        <div style="margin: 20px 0; display: flex; flex-direction: column; gap: 10px;">
+          <p class="lead" data-i18n="cta_geo" style="margin: 0;">Zone géographique : Europe & Afrique</p>
+          <p class="lead" data-i18n="cta_lang" style="margin: 0;">Langues de travail : Français, Anglais, Portugais</p>
+        </div>
+
+        <form style="display: flex; flex-direction: column; gap: 15px; max-width: 500px; margin-bottom: 30px;">
+          <input type="text" placeholder="Nom / Name" style="padding: 12px; border-radius: 8px; border: 1px solid var(--line); background: var(--panel2); color: var(--text);">
+          <input type="email" placeholder="Email" style="padding: 12px; border-radius: 8px; border: 1px solid var(--line); background: var(--panel2); color: var(--text);">
+          <textarea placeholder="Votre projet / Your project" rows="4" style="padding: 12px; border-radius: 8px; border: 1px solid var(--line); background: var(--panel2); color: var(--text);"></textarea>
+        </form>
+
+        <div class="cta" style="gap: 15px;">
+          <a class="btn primary" href="mailto:contact@kaferconsulting.com" data-i18n="btn_accompany">Demander un accompagnement</a>
+          <a class="btn ghost" href="#" data-i18n="btn_appointment">Planifier un rendez-vous</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container cols">
+    <div>
+      <div data-i18n="foot_left">KAFER Consulting — Paris, France</div>
+      <div class="small">Email : <a href="mailto:contact@kaferconsulting.com">contact@kaferconsulting.com</a></div>
+    </div>
+    <div class="small" style="text-align:right" data-i18n="foot_right">© KAFER Consulting. Tous droits réservés.</div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
